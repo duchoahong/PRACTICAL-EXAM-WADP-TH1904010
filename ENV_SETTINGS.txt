@@ -1,0 +1,17 @@
+Sua cac dong sau trong file .env cua project (thay cho gia tri mac dinh):
+
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=ProductManagerment
+DB_USERNAME=root
+DB_PASSWORD=
+
+SESSION_DRIVER=file
+CACHE_STORE=file
+QUEUE_CONNECTION=sync
+
+Luu y:
+- De thi ghi port 3306. Tren may cua ban Laragon MySQL dang chay port 3308,
+  nen khi tap o nha hay dat DB_PORT=3308. Khi thi, doi lai dung port cua may thi.
+- Doi DB_PASSWORD neu MySQL cua may thi co mat khau.
